@@ -18,18 +18,18 @@
 export const game = {
   // The name of your game. It shows on screen and in your
   // GAME: proof line. 2 to 24 letters.
-  name: "MariO",
+  name: "Mario",
 
   // The first message players read when the game starts.
   // Up to 80 letters.
   welcome: "Welcome to the arena! Press L to see your locks.",
 
   // Main colour: titles, buttons and your blaster's info.
-  accent: "Green",
+  accent: "#008000",
 
   // Second colour: warnings and NOT YET messages.
-  accent2: "red",
+  accent2: "#FF0000",
 
   // Colour for good news, like "Unlocked".
-  good: "yellow",
+  good: "#FFFF00",
 };
