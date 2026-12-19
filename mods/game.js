@@ -22,7 +22,7 @@ export const game = {
 
   // The first message players read when the game starts.
   // Up to 80 letters.
-  welcome: "Welcome to the arena! Press L to see your locks.",
+  welcome: "OH YEAH! Welcome to the Mario Universe! Press [L] and let the adventure begin!",
 
   // Main colour: titles, buttons and your blaster's info.
   accent: "#008000",
